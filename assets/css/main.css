@@ -69,6 +69,10 @@ h3{font:650 1.35rem/1.25 var(--display);letter-spacing:-.01em}
 .statement{font:500 clamp(1.7rem,3.6vw,2.7rem)/1.2 var(--display);letter-spacing:-.02em;max-width:26ch;margin-bottom:clamp(32px,5vw,56px)}
 .about-text{max-width:38rem}
 .about-text p+p{margin-top:1.1em}
+.about-text .about-before{margin-bottom:.6em}
+.about-roles{list-style:none;padding:0;margin:0 0 1.1em}
+.about-roles li{padding-left:1em;border-left:2px solid var(--line);margin-top:.9em}
+.about-roles b{font-family:var(--display);font-weight:600;color:var(--light)}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:clamp(40px,6vw,72px);
   border-top:1px solid var(--line)}
 .facts div{padding:22px 24px 6px 0}
