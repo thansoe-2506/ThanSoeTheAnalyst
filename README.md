@@ -11,7 +11,6 @@ Personal portfolio of Than Soe Aung, a data analyst in Yangon: SQL, Python, BI d
 ```
 index.html            the whole site, one page
 assets/css/main.css   styles
-assets/js/hero.js     interactive dot-map in the hero (canvas, no dependencies)
 assets/img/           case-study images (WebP)
 files/                downloadable CV
 archive/              the previous version of the site (HTML5 UP template), kept for reference
