@@ -1,60 +1,35 @@
-# Than Soe The Analyst Portfolio
+# Than Soe Aung — portfolio
 
-[![Live Demo](https://img.shields.io/badge/Live-Portfolio-blue)](https://thansoe-2506.github.io/ThanSoeTheAnalyst/)
+[![Live portfolio](https://img.shields.io/badge/Live-Portfolio-f5b94a?labelColor=0a2a33)](https://thansoe-2506.github.io/ThanSoeTheAnalyst/)
 
-## About
+Personal portfolio of Than Soe Aung, a data analyst in Yangon: SQL, Python, BI dashboards, KPI frameworks, reporting automation and geospatial analysis.
 
-Welcome! This repository contains the source code for my personal portfolio website, **Than Soe The Analyst**. The site showcases my data analysis projects, mapping work and professional experience.
+**Live site:** https://thansoe-2506.github.io/ThanSoeTheAnalyst/
 
-**Key Features:**
-
-* **Project highlights** demonstrating data analytics and GIS skills
-* **Details on technologies** like Python, SQL, Power BI and QGIS
-* **Case studies** with screenshots for significant projects
-* **Certificate gallery** documenting professional achievements
-* **Fully responsive** mobile-friendly design
-* **Clean, modern interface** based on the HTML5 UP Hyperspace template
-
-This portfolio is designed to help me connect with potential employers and collaborators who are interested in data-driven solutions.
-
-**View Live Portfolio:** [https://thansoe-2506.github.io/ThanSoeTheAnalyst/](https://thansoe-2506.github.io/ThanSoeTheAnalyst/)
-
-## Technologies Used
-
-This portfolio website is built using:
-
-* **Frontend:**
-  * HTML5, CSS3 and vanilla JavaScript
-  * SASS for style organization
-  * Font Awesome icons
-* **Deployment:**
-  * GitHub Pages
-* **Other Tools:**
-  * VS Code and Git for development
-
-## Getting Started
-
-If you'd like to run this portfolio website locally:
-
-1. **Clone the repository:**
-    ```bash
-    git clone https://github.com/thansoe-2506/ThanSoeTheAnalyst.git
-    ```
-2. **Navigate to the project directory:**
-    ```bash
-    cd ThanSoeTheAnalyst
-    ```
-3. **Open `index.html` in your browser** or serve the directory with a local web server.
-
-No additional dependencies are required.
-
-## Key Files and Folder Structure
+## Structure
 
 ```
-assets/         # CSS, JS and SASS source files
-images/         # Project and certificate images
-files/          # Downloadable documents such as my resume
-index.html      # Main landing page
-project01.html  # Example project detail page
+index.html            the whole site, one page
+assets/css/main.css   styles
+assets/img/           case-study images (WebP)
+files/                downloadable CV
+archive/              the previous version of the site (HTML5 UP template), kept for reference
 ```
 
+## Run locally
+
+No build step. Serve the folder with any static server:
+
+```bash
+python3 -m http.server 8000
+```
+
+then open http://localhost:8000.
+
+## Deployment
+
+GitHub Pages serves the `main` branch from the repository root. `.nojekyll` tells Pages to skip Jekyll processing.
+
+## Credits
+
+Fonts: Bricolage Grotesque and Source Serif 4 (SIL Open Font License) via Google Fonts. The files in `archive/` are based on the Hyperspace template by [HTML5 UP](https://html5up.net) (CC BY 3.0).
